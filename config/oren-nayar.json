@@ -1,0 +1,28 @@
+{
+  "input": {
+    "file_name": "../data/DepthMap_4.dat",
+    "z_scale": 0.65
+  },
+  "output": {
+    "file_name": "../out/DepthMap_4.wrl",
+    "format": "vrml",
+    "image_name": "../out/oren-nayar.bmp",
+    "width": 960,
+    "height": 720
+  },
+  "reflection_model": {
+    "name": "oren-nayar",
+    "color": [0.08, 0.36, 0.57],
+    "diffuse": 0.72,
+    "roughness_deg": 38
+  },
+  "light": {
+    "direction": [-0.65, 0.55, 0.75],
+    "intensity": 1,
+    "ambient": 0.065
+  },
+  "camera": {
+    "eye": [195, 110, 550],
+    "target": [133, 94, 50]
+  }
+}
